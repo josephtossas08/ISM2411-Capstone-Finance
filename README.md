@@ -1,6 +1,6 @@
 # ISM2411 Capstone: Small-Business Loan Portfolio Analysis
 
-**Video presentation:** Add your public YouTube video link here after recording.
+**Video presentation:** https://www.youtube.com/watch?v=XpPf4Pd1DrM
 
 ## Project overview
 This project analyzes 5,000 small-business loan records to explore credit risk and loan profitability. The cleaned dataset contains 4,960 records after removing 40 exact duplicate rows.
