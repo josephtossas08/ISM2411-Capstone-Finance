@@ -1,0 +1,12 @@
+CAPSTONE PRESENTATION QUICK REFERENCE
+
+Dataset: 5,000 original loan records; 4,960 after removing 40 exact duplicates.
+Overall default rate: 10.4%.
+Default rate below 600 credit score: 27.3%.
+Default rate 750+ credit score: 3.3%.
+Technology total recorded profit: $1,965,365.72.
+Restaurants total recorded loss: -$4,605,903.11.
+
+Main finding: Default rates decline as credit-score bands increase.
+Business implication: Use credit scores as one risk indicator, alongside other borrower information; do not automatically reject applicants based only on score.
+Second finding: Profitability varies substantially by industry; investigate drivers of restaurant portfolio losses.
